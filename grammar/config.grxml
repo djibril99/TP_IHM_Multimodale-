@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammar xmlns="http://www.w3.org/2001/06/grammar"
+         xml:lang="fr-FR"
+         version="1.0"
+         mode="voice"
+         root="commande">
+
+    <rule id="commande" scope="public">
+        <item repeat="1-">
+            <ruleref uri="#element"/>
+        </item>
+    </rule>
+
+    <rule id="element">
+        <one-of>
+            <item>creer<tag>out.concept = "creer";</tag></item>
+            <item>cree<tag>out.concept = "creer";</tag></item>
+            <item>dessiner<tag>out.concept = "creer";</tag></item>
+            <item>dessine<tag>out.concept = "creer";</tag></item>
+            <item>ajouter<tag>out.concept = "creer";</tag></item>
+
+            <item>deplacer<tag>out.concept = "deplacer";</tag></item>
+            <item>deplace<tag>out.concept = "deplacer";</tag></item>
+            <item>bouger<tag>out.concept = "deplacer";</tag></item>
+            <item>mettre<tag>out.concept = "deplacer";</tag></item>
+
+            <item>rectangle<tag>out.concept = "rectangle";</tag></item>
+            <item>cercle<tag>out.concept = "cercle";</tag></item>
+            <item>triangle<tag>out.concept = "triangle";</tag></item>
+            <item>losange<tag>out.concept = "losange";</tag></item>
+
+            <item>rouge<tag>out.concept = "rouge";</tag></item>
+            <item>vert<tag>out.concept = "vert";</tag></item>
+            <item>bleu<tag>out.concept = "bleu";</tag></item>
+
+            <item>ici<tag>out.concept = "ici";</tag></item>
+            <item>la<tag>out.concept = "ici";</tag></item>
+            <item>cet objet<tag>out.concept = "cetobjet";</tag></item>
+            <item>ce rectangle<tag>out.concept = "cetobjet";</tag></item>
+            <item>ce cercle<tag>out.concept = "cetobjet";</tag></item>
+            <item>ce triangle<tag>out.concept = "cetobjet";</tag></item>
+            <item>ce losange<tag>out.concept = "cetobjet";</tag></item>
+            <item>de cette couleur<tag>out.concept = "decettecouleur";</tag></item>
+            <item>cette couleur<tag>out.concept = "decettecouleur";</tag></item>
+        </one-of>
+    </rule>
+</grammar>

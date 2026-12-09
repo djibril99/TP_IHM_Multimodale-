@@ -1,0 +1,5 @@
+ivy-python>=2.2
+kivy>=2.3.0
+SpeechRecognition>=3.10.0
+sounddevice>=0.4.6
+numpy>=1.24.0
